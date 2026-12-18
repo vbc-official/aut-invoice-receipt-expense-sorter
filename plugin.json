@@ -1,0 +1,17 @@
+{
+  "name": "aut-invoice-receipt-expense-sorter",
+  "displayName": "Automated Receipt Parsing, Naming, and Monthly Expense Folder Sorting (Tự động trích xuất hóa đơn, đặt tên chuẩn và phân loại thư mục chi phí tháng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-invoice-receipt-expense-sorter",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automated Receipt Parsing, Naming, and Monthly Expense Folder Sorting | Tự động trích xuất hóa đơn, đặt tên chuẩn và phân loại thư mục chi phí tháng - Tự động đọc tên nhà cung cấp",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-invoice-receipt-expense-sorter (Tự động trích xuất hóa đơn, đặt tên chuẩn và phân loại thư mục chi phí tháng) to my current task",
+    "Validate inputs and checklist for aut-invoice-receipt-expense-sorter"
+  ]
+}
